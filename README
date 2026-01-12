@@ -1,0 +1,26 @@
+# Mi Programa
+
+Este repositorio contiene un ejecutable (.exe) creado con Python.
+
+## Descripción
+Este programa ha sido desarrollado con fines educativos y de pruebas.  
+El ejecutable fue generado usando Python y PyInstaller.
+
+## Contenido
+- Ejecutable compilado para Windows
+- Releases con versiones estables del programa
+
+## Uso
+1. Descarga el archivo `.exe` desde la sección **Releases**
+2. Ejecuta el programa en un entorno autorizado
+
+## Requisitos
+- Sistema operativo Windows
+
+## Aviso legal
+Este software se proporciona únicamente con fines educativos.  
+El autor no se hace responsable del uso indebido del programa.  
+Utilízalo solo en sistemas donde tengas permiso explícito.
+
+## Autor
+Desarrollado por el propietario de este repositorio.
